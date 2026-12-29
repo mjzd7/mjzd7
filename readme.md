@@ -6,7 +6,7 @@ I’m a full stack developer in Gurgaon, India. I build JavaScript applications 
 
 ## Invariant
 
-[Run JavaScript](https://invariant-js.vercel.app/) · [Browse the code](https://github.com/mjzd7/leetcode-top-interview-150-javascript) · [Try Linked List Cycle](https://github.com/mjzd7/leetcode-top-interview-150-javascript/blob/main/08-linked-list/01-linked-list-cycle.md)
+[Run JavaScript](https://invariant.mohitdagar.in/) · [Browse the code](https://github.com/mjzd7/leetcode-top-interview-150-javascript) · [Try Linked List Cycle](https://github.com/mjzd7/leetcode-top-interview-150-javascript/blob/main/08-linked-list/01-linked-list-cycle.md)
 
 Why do two pointers moving at different speeds eventually meet in a cycle? I built Invariant to make questions like that easier to follow. I wrote solution guides for 150 LeetCode problems across 23 topics and built 450 step-by-step traces with Acorn.
 
